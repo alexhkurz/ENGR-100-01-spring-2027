@@ -2,5 +2,9 @@
 
 **Week 1**
 
-- **L1.1**: General introduction.
-- **L1.2**:
+- **L1**: General introduction.
+  - Introduction to Agentic Engineering and Open Source Software Development
+  - Accessing the teamserver
+  - Creating personal user instructions
+- **L2**:
+  - 
