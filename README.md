@@ -1,1 +1,1 @@
-# ENGR 100-01, Spring 2027
+# ENGR 100 AI Engineering Tools
