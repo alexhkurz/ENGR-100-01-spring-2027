@@ -15,6 +15,7 @@ Useful Links:
 - [ClawHub Skills](https://clawhub.ai/skills)
 - [Agent Templates](https://clawhub.ai/templates)
 - [OpenClaw Discord Server](https://discord.com/invite/clawd)
+- [Claude Academy: The AI-Native Software Development Lifecycle (SDLC) Playbook](https://academy.claude.com/courses/ai-native-sdlc-playbook)
 
 References:
 - [OpenClaw Documentation](https://docs.openclaw.ai)
